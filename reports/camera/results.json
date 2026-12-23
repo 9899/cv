@@ -1,0 +1,31 @@
+{
+  "detected_frames": 12,
+  "rms_px": 0.27009375557956544,
+  "frames": {
+    "board_00.png": 0.3096233308315277,
+    "board_01.png": 0.3328332006931305,
+    "board_02.png": 0.38781172037124634,
+    "board_03.png": 0.3603293001651764,
+    "board_04.png": 0.21694731712341309,
+    "board_05.png": 0.2249799370765686,
+    "board_06.png": 0.25260376930236816,
+    "board_07.png": 0.22398890554904938,
+    "board_08.png": 0.1503184288740158,
+    "board_09.png": 0.1551709622144699,
+    "board_10.png": 0.2378452569246292,
+    "board_11.png": 0.27132850885391235
+  },
+  "worst_frame": "board_02.png",
+  "shift_xy_px": [
+    14.0,
+    -9.0
+  ],
+  "shifted_frame_rms_fixed_model_px": 2.310887575149536,
+  "shifted_refit_global_rms_px": 0.6836030345737201,
+  "source_exif": {
+    "Model": "Synthetic model",
+    "Software": "University camera exercise",
+    "Make": "Teaching camera"
+  },
+  "clean_exif_count": 0
+}

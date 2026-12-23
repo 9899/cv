@@ -1,0 +1,7 @@
+numpy==2.5.5
+opencv-contrib-python==4.14.0.94
+matplotlib==3.11.2
+pillow==13.0.0
+jupyterlab==4.6.6
+scikit-learn==1.10.0
+torch==2.15.0

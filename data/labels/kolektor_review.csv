@@ -1,0 +1,13 @@
+review_id,path,reference_label,review_label,comment
+1,data/raw/kolektor/kos47/Part2.png,1,1,Тёмная линия с локальным утолщением у правого края.
+2,data/raw/kolektor/kos31/Part0.png,0,0,"Зернистая поверхность, связная тёмная линия не видна."
+3,data/raw/kolektor/kos18/Part3.png,1,1,Тонкая косая линия доходит до правого края.
+4,data/raw/kolektor/kos29/Part6.png,0,0,Есть плавная неоднородность яркости и зерно.
+5,data/raw/kolektor/kos18/Part6.png,0,0,Контрастные точки рассеяны по текстуре без связной линии.
+6,data/raw/kolektor/kos35/Part5.png,1,1,У правой кромки заметна непрерывная тёмная борозда.
+7,data/raw/kolektor/kos45/Part3.png,1,1,Выраженная косая тёмная трещина у правого края.
+8,data/raw/kolektor/kos48/Part4.png,0,0,Светлое пятно без различимой тёмной трещины.
+9,data/raw/kolektor/kos16/Part0.png,0,0,"Яркий вертикальный след, без тёмной линии поперёк текстуры."
+10,data/raw/kolektor/kos16/Part5.png,1,1,Длинная тёмная линия с изгибом у правого края.
+11,data/raw/kolektor/kos41/Part6.png,0,0,Локальный мелкий рисунок поверхности без протяжённого разрыва.
+12,data/raw/kolektor/kos50/Part4.png,1,uncertain,Справа короткая слабоконтрастная линия. На 160×400 трудно отделить от текстуры.

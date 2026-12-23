@@ -1,0 +1,72 @@
+{
+  "orb": {
+    "keypoints": [
+      103,
+      133
+    ],
+    "ratio_matches": 47,
+    "ransac_inliers": 40,
+    "false_match_error_px": 149.86708836010217
+  },
+  "document": {
+    "mean_control_error_px": 3.23379872801142e-06,
+    "mean_error_after_corner_shift_px": 3.3131386655138315
+  },
+  "video": {
+    "manual_count": 1,
+    "comparison": {
+      "Фиксированный фон": {
+        "count": 0,
+        "event_frames": [],
+        "count_error": 1,
+        "mean_iou": 0.5790765898220028,
+        "mean_iou_from_frame_30": 0.02333333333333333,
+        "missing_boxes": 0,
+        "median_ms": 7.5768340029753745,
+        "timings_ms": [
+          8.676249999552965,
+          7.473208010196686,
+          7.249833986861631,
+          7.288541994057596,
+          7.606415980262682,
+          7.603999983984977,
+          7.5768340029753745
+        ]
+      },
+      "Поправка освещения": {
+        "count": 1,
+        "event_frames": [
+          33
+        ],
+        "count_error": 0,
+        "mean_iou": 0.9146439696898412,
+        "mean_iou_from_frame_30": 0.9181796796475695,
+        "missing_boxes": 0,
+        "median_ms": 7.652707980014384,
+        "timings_ms": [
+          7.955415989272296,
+          7.672499981708825,
+          7.4295410013291985,
+          7.574834016850218,
+          7.815749995643273,
+          7.442541013006121,
+          7.652707980014384
+        ]
+      }
+    },
+    "jitter_naive_count": 3,
+    "jitter_hysteresis_count": 1,
+    "majority_foreground_counterexample_iou": 0.0,
+    "platform": "Darwin arm64",
+    "python": "3.12.14",
+    "opencv": "4.14.0",
+    "numpy": "2.5.5",
+    "fps": 12.0,
+    "frame_count": 48,
+    "threshold": 25,
+    "step": 4,
+    "min_area": 20,
+    "hysteresis_px": 6,
+    "max_gap": 2
+  }
+}

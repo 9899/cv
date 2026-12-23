@@ -1,0 +1,42 @@
+{
+  "mse": {
+    "Эталон": 0.0,
+    "Соль и перец": 2304.8563639322915,
+    "Среднее": 592.6181640625,
+    "Медиана": 285.418701171875
+  },
+  "mean_on_thin_line": {
+    "Эталон": 240.0,
+    "Соль и перец": 226.8,
+    "Среднее": 100.76,
+    "Медиана": 39.1
+  },
+  "sobel_edge_pixels": {
+    "60": 4701,
+    "180": 1621
+  },
+  "scale_px_per_mm": 2.0,
+  "reference_width_px": 100,
+  "object_width_px": 160,
+  "truth_mm": 80,
+  "measurements": [
+    {
+      "delta_px": 0,
+      "width_mm": 80.0,
+      "absolute_error_mm": 0.0,
+      "relative_error_pct": 0.0
+    },
+    {
+      "delta_px": -4,
+      "width_mm": 78.0,
+      "absolute_error_mm": 2.0,
+      "relative_error_pct": 2.5
+    },
+    {
+      "delta_px": 4,
+      "width_mm": 82.0,
+      "absolute_error_mm": 2.0,
+      "relative_error_pct": 2.5
+    }
+  ]
+}
